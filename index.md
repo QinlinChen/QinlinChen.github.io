@@ -2,7 +2,7 @@
 
 # Qinlin Chen (陈钦霖)
 
-- Ph.D. Student.
+- Recent Ph.D. Graduate.
 - [Pascal Research Group][pascal], [Institute of Computer Software][ics].
 - [School of Computer Science][njucs], [Nanjing University][nju].
 
@@ -12,7 +12,7 @@ Contact:
 
 ## About
 
-I will be a postdoctoral researcher in the [Pascal Research Group][pascal] at Nanjing University, advised by [Yue Li][yueli] (李樾) and [Xiaoxing Ma][xiaoxingma] (马晓星).
+I will likely be a postdoctoral researcher in the [Pascal Research Group][pascal] at Nanjing University.
 My research interests include programming languages, infrastructure systems, and software reliability methods.
 Currently, I focus on the intersection of hardware and programming language techniques, such as static analysis for Verilog.
 
