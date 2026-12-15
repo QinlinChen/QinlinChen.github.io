@@ -1,4 +1,4 @@
-| [Home](index.md) | [My Reading List](reading-list.md) | [Github](https://github.com/QinlinChen) | [Zhihu](https://www.zhihu.com/people/QinlinChen) |
+| [Home](index.md) | [Github](https://github.com/QinlinChen) | [My Reading List](reading-list.md) | [Zhihu](https://www.zhihu.com/people/QinlinChen) |
 
 # Qinlin Chen (陈钦霖)
 
