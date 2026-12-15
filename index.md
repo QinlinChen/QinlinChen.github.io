@@ -74,12 +74,12 @@ Corresponding authors are marked with an asterisk (\*).
 
 ## Awards & Honors
 
-- 2025年南京大学博士研究生创优项目
+- Nanjing University Doctoral Excellence Program, 2025 (2025年南京大学博士研究生创优项目)
 - OOPSLA 2024 Distinguished Artifact Reviewer Award
 - OOPSLA 2023 Distinguished Artifact Award
-- 2023年江苏银行奖学金 (Bank of Jiangsu Scholarship, 2023)
-- 南京大学2020届优秀毕业生 (Outstanding Graduates Awards of Nanjing University, 2020)
-- 2019年南京大学拔尖计划奖学金特等奖
+- Bank of Jiangsu Scholarship, 2023 (2023年江苏银行奖学金)
+- Outstanding Graduate, Nanjing University, 2020 (南京大学2020届优秀毕业生)
+- Nanjing University Top Talent Program Scholarship (Grand Prize), 2019 (2019年南京大学拔尖计划奖学金特等奖)
 
 ## Posts
 
