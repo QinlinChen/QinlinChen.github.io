@@ -16,13 +16,13 @@ I am studying for a Ph.D. degree in the [Pascal Research Group][pascal] at Nanji
 
 ## Education
 
-- Nanjing University (Sep 2022 - now), China
-  - Studying for a Ph.D. Degree in Computer Science and Technology
+- Nanjing University (Sep. 2022 - Dec. 2026), China
+  - Recevied a Ph.D. Degree in Computer Science and Technology
   - Supervisor: [Yue Li][yueli] & [Tian Tan][tiantan]
-- Nanjing University (Sep 2020 - Jul 2022), China
+- Nanjing University (Sep. 2020 - Jul. 2022), China
   - Studying for a M.Sc. Degree in Computer Science and Technology
   - Advisor: [Yanyan Jiang][yanyanjiang]
-- Nanjing University (Sep 2016 - Jul 2020), China
+- Nanjing University (Sep. 2016 - Jul. 2020), China
   - Recevied a B.Sc. Degree in Computer Science and Technology
 
 ## Publications
