@@ -12,7 +12,9 @@ Contact:
 
 ## About
 
-I am studying for a Ph.D. degree in the [Pascal Research Group][pascal] at Nanjing University. I am supervised by [Yue Li][yueli] (李樾). I have my interest in programming languages, software reliability methods, and infrastructure systems. Currently I am focusing on applying modern PL&SE techniques to hardware descrpition languages.
+I will be a postdoctoral researcher in the [Pascal Research Group][pascal] at Nanjing University, advised by [Yue Li][yueli] (李樾) and [Xiaoxing Ma][xiaoxingma] (马晓星).
+My research interests include programming languages, infrastructure systems, and software reliability methods.
+Currently, I focus on the intersection of hardware and programming language techniques, such as static analysis for Verilog.
 
 ## Education
 
@@ -37,7 +39,7 @@ Corresponding authors are marked with an asterisk (\*).
 - (ArXiv'26) [Qihe: A General-Purpose Static Analysis Framework for Verilog](https://arxiv.org/abs/2601.11408). [[PDF](papers/2026_ArXiv_Qihe.pdf)] [[Homepage][qihe]]
   - **Qinlin Chen**, [Nairen Zhang][nairenzhang], [Jinpeng Wang][jinpengwang], [Jiacai Cui][jiacaicui], Tian Tan\*, Xiaoxing Ma, Chang Xu, Jian Lu, and Yue Li\*.
 - (POPL'26) [ChiSA: Static Analysis for Lightweight Chisel Verification](https://dl.acm.org/doi/10.1145/3776660). [[PDF](papers/2026_POPL_ChiSA.pdf)] [[Artifact](https://doi.org/10.5281/zenodo.17281239)]
-  - [Jiacai Cui][jiacaicui], **Qinlin Chen**, Zhongsheng Zhan, Tian Tan\*, and Yue Li\*.   
+  - [Jiacai Cui][jiacaicui], **Qinlin Chen**, Zhongsheng Zhan, Tian Tan\*, and Yue Li\*.
 
 ### Hardware Programming Languages and Semantics
 
@@ -94,7 +96,8 @@ I wrote some posts (in Chinese) on Zhihu for fun. Click [here](https://www.zhihu
 
 [yueli]: https://cs.nju.edu.cn/yueli/
 [tiantan]: https://silverbullettt.bitbucket.io/
-[yanyanjiang]: https://ics.nju.edu.cn/~jyy/
+[yanyanjiang]: https://jiangyy.github.io/
+[xiaoxingma]: https://ics.nju.edu.cn/people/xiaoxingma/
 [jiacaicui]: https://www.cuijiacai.com/
 [nairenzhang]: https://naiiren.github.io/
 [jinpengwang]: https://jjppp.github.io/
